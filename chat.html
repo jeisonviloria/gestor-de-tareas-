@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Sistema de Gestión de Tareas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Chat del Equipo</h1>
+            <div class="user-info">
+                <span class="user-name">Usuario</span>
+                <i class="fas fa-user-circle"></i>
+                <button onclick="window.location.href='index.html'" class="btn-secondary">
+                    <i class="fas fa-tasks"></i> Ir a Tareas
+                </button>
+                <button onclick="logout()" class="btn-secondary">
+                    <i class="fas fa-sign-out-alt"></i> Cerrar sesión
+                </button>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div class="users-list">
+                <h2>Usuarios en línea</h2>
+                <div class="search-user">
+                    <input type="text" id="searchUser" placeholder="Buscar usuario...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div id="usersList">
+                    <!-- Los usuarios se cargarán dinámicamente aquí -->
+                </div>
+            </div>
+
+            <div class="chat-main">
+                <div class="chat-header">
+                    <h3 id="currentChatUser">Selecciona un usuario para chatear</h3>
+                    <div class="chat-status">
+                        <span id="userStatus"></span>
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Los mensajes se cargarán dinámicamente aquí -->
+                </div>
+
+                <div class="chat-input">
+                    <textarea id="messageInput" placeholder="Escribe un mensaje..." rows="2"></textarea>
+                    <button id="sendMessage" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="chat.js"></script>
+</body>
+</html>
